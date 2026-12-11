@@ -1,0 +1,9 @@
+[
+  "--install` from a sites folder (dev, test, sandboxes, demos): the app is the official",
+  ".ddev.site: an app with server rendering by its own",
+  "` sets up webship-js with the step pack @webship-js/angular-steps on such an app: its steps",
+  "`bash cmd-angular-project.sh",
+  "`bash cmd-tools-testing.sh",
+  "the app's container, where Node.js runs, and served at https://",
+  "The app's source is in"
+]
