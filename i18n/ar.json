@@ -1,0 +1,10 @@
+{
+  "--install` from a sites folder (dev, test, sandboxes, demos): the app is the official": "--install` من مجلد مواقع (dev وtest وsandboxes وdemos): التطبيق هو التطبيق الرسمي",
+  ".ddev.site: an app with server rendering by its own": ".ddev.site: تطبيق بعرض من جهة الخادم عبر",
+  "` sets up webship-js with the step pack @webship-js/angular-steps on such an app: its steps": "` يُعدّ webship-js مع حزمة الخطوات @webship-js/angular-steps على تطبيق كهذا: خطواتها",
+  "`bash cmd-angular-project.sh": "`bash cmd-angular-project.sh",
+  "`bash cmd-tools-testing.sh": "`bash cmd-tools-testing.sh",
+  "the app's container, where Node.js runs, and served at https://": "حاوية التطبيق، حيث يعمل Node.js، ويُقدَّم على https://",
+  "The app's source is in": "مصدر التطبيق في",
+  "Angular": "Angular"
+}
